@@ -35,4 +35,4 @@ The practice passphrase is in data/passphrase.txt only so that the commands run 
 ## What this project taught me
 I learned how PBKDF2 and AES-256-GCM work together to protect files using a password. The hardest part was understanding key derivation, header validation, and handling incorrect passwords or modified files. Next, I would like to complete more manual tests and improve the tool's security and usability.
 ## Screenshort
-![The tool running in a terminal](Screenshot 2026-12-23 173142.png)
+![The tool running in a terminal](test.png)
