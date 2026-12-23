@@ -3,8 +3,9 @@
 A command-line tool that locks a file with a password, using AES-256-GCM and a key made with PBKDF2, and refuses to unlock it if a single bit was changed.
 
 **Built for:** Workora Cyber Security, Task 4 (File Protection Utility)
+## Screenshort
 
-![The tool running in a terminal]Screenshot 2026-12-23 173142.png
+![The tool running in a terminal](Screenshot 2026-12-23 173142.png)
 
 ## What it does
 
