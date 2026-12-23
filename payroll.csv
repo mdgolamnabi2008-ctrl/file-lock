@@ -1,0 +1,25 @@
+employee_id,name,team,monthly_salary_inr,joined
+TW001,Neel Nair,Support,34000,2020-05-10
+TW002,Dev Ali,Support,30500,2023-11-13
+TW003,Rohan Shah,Finance,63500,2020-04-16
+TW004,Ira Sinha,Support,30500,2026-05-01
+TW005,Pooja Menon,Support,37500,2026-04-14
+TW006,Vihaan Khan,Sales,72000,2022-07-15
+TW007,Meera Verma,Engineering,97500,2022-05-27
+TW008,Kabir Verma,Design,57000,2018-08-21
+TW009,Aarav Verma,Support,44500,2026-11-16
+TW010,Varun Kulkarni,Support,32500,2021-02-14
+TW011,Manav Menon,Engineering,124000,2022-03-12
+TW012,Dev Rao,Sales,81500,2023-11-18
+TW013,Kabir Pillai,Engineering,109000,2019-01-23
+TW014,Kavya Das,Engineering,103500,2021-02-11
+TW015,Zoya Bose,Engineering,105000,2025-01-02
+TW016,Zoya Sinha,Support,30500,2022-12-22
+TW017,Sana Rao,Support,28500,2023-05-11
+TW018,Tara Patil,Engineering,120500,2019-05-20
+TW019,Isha Rao,Engineering,124500,2022-03-09
+TW020,Rohan Pillai,Sales,72000,2020-06-19
+TW021,Tara Bose,Design,75000,2018-08-06
+TW022,Kavya Kulkarni,Support,39500,2022-10-04
+TW023,Diya Iyer,Sales,47000,2024-04-04
+TW024,Tara Iyer,Design,55500,2018-12-06
